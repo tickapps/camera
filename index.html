@@ -4,15 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Timestamp Camera - Time & GPS+ | Free Timestamp & GPS Watermark Camera App</title>
+  <title>Timestamp Camera with GPS Map | Photo and Video Watermarks</title>
   <meta name="description"
-    content="Timestamp Camera - Time & GPS+ is a free camera app for iPhone and Android that adds date, time, GPS coordinates, address, map, temperature, and atmospheric pressure watermarks to photos and videos. No subscription, no in-app purchases.">
+    content="Timestamp Camera is a free camera app for iPhone and Android that adds date, time, GPS coordinates, address, map, temperature, and atmospheric pressure watermarks to photos and videos. No subscription, no in-app purchases.">
   <link rel="canonical" href="https://camera.appro7.com/">
   <link rel="alternate" hreflang="en" href="https://camera.appro7.com/">
   <link rel="alternate" hreflang="zh-Hans" href="https://camera.appro7.com/zh-cn/">
   <link rel="alternate" hreflang="x-default" href="https://camera.appro7.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Timestamp Camera - Time & GPS+">
+  <meta property="og:title" content="Timestamp Camera">
   <meta property="og:description"
     content="Add date, time, GPS, map, and address watermarks to photos and videos on iPhone and Android.">
   <meta property="og:url" content="https://camera.appro7.com/">
@@ -31,14 +31,14 @@
       "@type": "MobileApplication",
       "@id": "https://camera.appro7.com/#app",
       "url": "https://camera.appro7.com/",
-      "name": "Timestamp Camera - Time & GPS+",
-      "alternateName": ["Timestamp Camera", "天天水印相机"],
+      "name": "Timestamp Camera",
+      "alternateName": ["Timestamp Camera with GPS Map", "Timestamp Camera - Time & GPS+", "天天水印相机", "天天水印相机-时间地点和工作水印，GPS经纬度地图与海拔"],
       "operatingSystem": ["iOS", "Android"],
       "applicationCategory": "MultimediaApplication",
       "description": "A free, ad-supported camera app for iOS and Android that adds date, time, GPS, address, map, altitude, bearing, temperature, and pressure watermarks while capturing photos and videos. Six templates support work records, inspections, and plant records. Combine selected images into a multi-photo report or compare two images before and after. Reports are created on the device, and imported images keep their existing watermarks. iOS and Android also support 4:3 and square 1:1 framing, whole-watermark resizing, offline coordinates and altitude, and quick access to template and location settings. A 3-, 5-, or 10-second photo timer shows a countdown, and an electronic level helps with framing.",
       "image": "https://camera.appro7.com/app-icon2.jpg",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "publisher": { "@id": "https://camera.appro7.com/#publisher" },
+      "copyrightHolder": { "@id": "https://camera.appro7.com/#publisher" },
       "installUrl": [
         "https://apps.apple.com/us/app/timestamp-camera-time-gps/id6763968001",
         "https://play.google.com/store/apps/details?id=com.timestamp.camera.gps.map"
@@ -52,9 +52,10 @@
       "@type": "WebPage",
       "@id": "https://camera.appro7.com/#webpage",
       "url": "https://camera.appro7.com/",
-      "name": "Timestamp Camera - Time & GPS+",
+      "name": "Timestamp Camera",
       "mainEntity": { "@id": "https://camera.appro7.com/#app" },
-      "inLanguage": "en"
+      "inLanguage": "en",
+      "dateModified": "2026-12-23"
     }
   ]
 }
@@ -235,6 +236,11 @@
       color: #205e43;
       font-weight: 650;
     }
+    .store-names { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+    .store-names p { margin: 0; font-size: .94rem; line-height: 1.6; overflow-wrap: anywhere; }
+    .repair { margin: 22px 0; border-inline-start: 3px solid #258266; padding-inline-start: 16px; }
+    .repair h3 { margin-top: 0; }
+    .repair li + li { margin-top: 8px; }
   </style>
   <link rel="stylesheet" href="./assets/template-examples/gallery.css">
 </head>
@@ -287,9 +293,9 @@
     </nav>
 
     <header>
-      <img src="./app-icon2.jpg" alt="Timestamp Camera - Time & GPS+ app icon" width="300" height="300">
-      <h1>Timestamp Camera - Time &amp; GPS+</h1>
-      <p class="tagline">Timestamp Camera - Time &amp; GPS+ is a free timestamp camera app that adds real-time date,
+      <img src="./app-icon2.jpg" alt="Timestamp Camera app icon" width="300" height="300">
+      <h1>Timestamp Camera</h1>
+      <p class="tagline">Timestamp Camera is a free app that adds real-time date,
         time, GPS location, map, and address watermarks to your photos and videos.</p>
     </header>
 
@@ -304,8 +310,13 @@
       </a>
     </div>
 
+    <div class="store-names">
+      <p><strong>App Store (US)</strong> · 泽沛 许<br>Timestamp Camera with GPS Map</p>
+      <p><strong>Google Play</strong> · Malt Creative<br>Timestamp Camera - Time &amp; GPS+</p>
+    </div>
+
     <h2>What information can a timestamp camera add to photos and videos?</h2>
-    <p>Timestamp Camera - Time &amp; GPS+ adds selected details while you capture a photo or video. Choose the fields
+    <p>Timestamp Camera adds selected details while you capture a photo or video. Choose the fields
       you need for a work record, inspection, delivery, or outdoor photo.</p>
     <ul>
       <li><strong>Map:</strong> embed a map in the watermark, with Standard, Satellite, and Hybrid map types. The iOS
@@ -368,6 +379,15 @@
     <p>After you take a photo in the app, tap Report beside the shutter and choose a template.</p>
     <h3>Before &amp; After Comparison</h3>
     <p>Compare two photos of the same job side by side or one above the other. Tap to swap their positions. Give each photo its own label, such as “Before repair” and “After repair”. In the report settings, you can add a title and status, show or hide the date, and choose colors for the title and divider.</p>
+    <section class="repair">
+      <h3>Can I stamp an old photo for a repair report?</h3>
+      <p>No. You can pair an old photo with a newly stamped one in a report. Any watermark on the old photo stays as it is.</p>
+      <ol>
+        <li><strong>Before the repair.</strong> For a hallway light replacement, frame the light and a nearby door together. Choose the time and location fields before taking the photo, or use an existing photo for this step.</li>
+        <li><strong>After the repair.</strong> Line up the same door frame and take a photo in the app. To include a company logo on iOS, first add it to a supported template. The custom image becomes part of the watermark on new shots.</li>
+        <li><strong>Share the result.</strong> Tap Report and choose Before &amp; After Comparison. Select the two photos and label them “Before” and “After”. Try “Hallway light replacement” as the title and “Completed” as the status.</li>
+      </ol>
+    </section>
     <h3>Multi-Photo Report</h3>
     <ol>
       <li><strong>Select your images.</strong> Choose 1–42 watermarked photos taken in the app or other images from your
@@ -488,7 +508,7 @@
 
     <h2>Frequently asked questions</h2>
     <div class="faq">
-      <h3>Is Timestamp Camera - Time &amp; GPS+ free?</h3>
+      <h3>Is Timestamp Camera free?</h3>
       <p>Yes. It is free to use, with no subscription and no in-app purchases. The app is supported by ads.</p>
 
       <h3>What information can it stamp on photos?</h3>

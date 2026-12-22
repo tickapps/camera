@@ -30,13 +30,13 @@
         "@id": "https://camera.appro7.com/#app",
         "url": "https://camera.appro7.com/",
         "name": "天天水印相机",
-        "alternateName": ["Timestamp Camera - Time & GPS+", "Timestamp Camera", "天天水印相机"],
+        "alternateName": ["天天水印相机-时间地点和工作水印，GPS经纬度地图与海拔", "Timestamp Camera with GPS Map", "Timestamp Camera - Time & GPS+", "Timestamp Camera"],
         "operatingSystem": ["iOS", "Android"],
         "applicationCategory": "MultimediaApplication",
         "description": "一款支持 iOS 和 Android、通过广告支持运营的免费水印相机，可在拍摄照片和视频时添加日期时间、GPS、地址、地图、海拔、方位角、温度和气压；六种模板用于工作、巡检和植物记录。可将选定图片制作成多格报告，也可把两张照片做成双格对比。报告在设备上生成，导入图片会保留原有水印。iOS 与 Android 还支持4:3与1:1画幅切换、整体水印尺寸调节、离线获取经纬度与海拔，以及点击水印或地址进入对应设置。支持 3 秒、5 秒或 10 秒定时拍照并显示倒计时，还提供电子水平仪辅助构图。",
         "image": "https://camera.appro7.com/app-icon2.jpg",
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "publisher": { "@id": "https://camera.appro7.com/#publisher" },
+        "copyrightHolder": { "@id": "https://camera.appro7.com/#publisher" },
         "sameAs": [
           "https://apps.apple.com/us/app/timestamp-camera-time-gps/id6763968001",
           "https://play.google.com/store/apps/details?id=com.timestamp.camera.gps.map"
@@ -49,7 +49,7 @@
         "name": "天天水印相机",
         "mainEntity": { "@id": "https://camera.appro7.com/#app" },
         "inLanguage": "zh-Hans",
-        "dateModified": "2026-11-02"
+        "dateModified": "2026-12-23"
       }
     ]
   }
@@ -214,6 +214,11 @@
       color: #205e43;
       font-weight: 650;
     }
+    .store-names { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+    .store-names p { margin: 0; font-size: .94rem; line-height: 1.6; overflow-wrap: anywhere; }
+    .repair { margin: 22px 0; border-inline-start: 3px solid #258266; padding-inline-start: 16px; }
+    .repair h3 { margin-top: 0; }
+    .repair li + li { margin-top: 8px; }
   </style>
   <link rel="stylesheet" href="../assets/template-examples/gallery.css">
 </head>
@@ -243,6 +248,11 @@
         aria-label="前往 Google Play 下载">
         <img src="../gp_btn.png" alt="前往 Google Play 下载" width="360" height="120">
       </a>
+    </div>
+
+    <div class="store-names">
+      <p><strong>App Store</strong> · 泽沛 许<br>中国大陆商店显示为「天天水印相机-时间地点和工作水印，GPS经纬度地图与海拔」，美国商店显示为 <span lang="en">Timestamp Camera with GPS Map</span>。</p>
+      <p><strong>Google Play</strong> · Malt Creative<br>英文名称为 <span lang="en">Timestamp Camera - Time &amp; GPS+</span>。</p>
     </div>
 
     <h2>拍摄照片和视频时可以添加哪些水印信息？</h2>
@@ -298,6 +308,15 @@
     <p>先在 App 内拍一张照片，再点快门旁的「报告」，选择报告模板。</p>
     <h3>双格对比</h3>
     <p>把同一处维修前后的两张照片左右并排或上下拼接，点「互换」即可交换位置。两张照片的标签可以分别改成「维修前」和「维修后」。在「编辑报告」中还可填写标题和状态，选择是否显示日期，并调整标题和分隔线的颜色。</p>
+    <section class="repair">
+      <h3>换灯前后怎么拍？能给旧照片补水印吗？</h3>
+      <p>不能给旧照片补水印。你可以把旧照片放进报告，和新拍的水印照片并排展示。</p>
+      <ol>
+        <li><strong>换灯前。</strong>选好时间、地点等字段，让灯和门框同时入镜。若已有旧照，可直接用作「维修前」。</li>
+        <li><strong>换灯后。</strong>在同一位置对齐门框，用 App 再拍一张。需要公司标志时，可先在 iOS 支持的模板中把 Logo 设为水印的一部分。「自定义图片」指这里的 Logo 等图片。</li>
+        <li><strong>交付。</strong>点「报告」里的「双格对比」，选择两张图，分别标记「维修前」「维修后」。例如，标题写「走廊换灯」，状态写「已完成」。旧照原有的水印保持不变。</li>
+      </ol>
+    </section>
     <h3>多格报告</h3>
     <ol>
       <li><strong>选择图片。</strong>选择 1–42 张 App 拍摄的水印照片或相册图片。原有水印会保留；导入图片不会添加水印。图片固定为每行 3 张，报告长图会随图片数量增加而变长。</li>
